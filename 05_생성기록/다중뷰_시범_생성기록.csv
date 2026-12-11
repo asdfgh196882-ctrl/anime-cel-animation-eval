@@ -1,0 +1,10 @@
+clip,motion,character,condition,refs,background,model,resolution,aspect,duration,credits,generation_id
+pA_c12_single,mA,c12,single,concept,sunny cafe terrace,kling-video-v3_0_omni,720p,16:9,5,45,AbirfPG-xE2R4oeDfQSW1V9rcm5gFq6et8ZOSn3uKqsqmiUJtc6L5piYGlvepfs1CJRCoTRw
+pA_c12_multi,mA,c12,multi,concept+ref1-3 (image_1-4),sunny cafe terrace,kling-video-v3_0_omni,720p,16:9,5,45,AQJbN2welE1V8QoDfcNA9-ztH6N0Vixnwq0JklSAbZ29IGkG3Fh4g6w9ycsYk8NCMmGCcBCo
+pA_c18_single,mA,c18,single,concept,cozy room evening,kling-video-v3_0_omni,720p,16:9,5,45,AV8ANhBS_EkF-PiSu0YNYqSie4UFCdSJG7Rxjx8XHlbQWK0iQQySVBuTGUaTRFOOLNkCoEzd
+pA_c18_multi,mA,c18,multi,concept+ref1-3 (image_1-4),cozy room evening,kling-video-v3_0_omni,720p,16:9,5,45,AQwUsP7alAQcTPyZi364_k_h2EWfAEBFHYQkFUkGfkAqODqTLf57_Fslr648qtt6lABrICM3
+pB_single,mB,c12(left)+c18(right),single,concepts (image_1-2),night forest camp (as source),kling-video-v3_0_omni,720p,16:9,5,45,AYmwic5Ehd446gTdCLM2yYaiOtaZuhM7AgoXlvTFrAYvxe-V4Lu-92yC-U7oEhTzEQYI-uRd
+pB_multi,mB,c12(left)+c18(right),multi,elements 328919778315384 / 328913417664045 (concept cover + ref1-3),night forest camp (as source),kling-video-v3_0_omni,720p,16:9,5,45,AQtJ6FgcbIaQeU0ysOIiXHBNFEZQqtm2Xyq3uKG4q92ANDLXmmMryoNf0HpZi-tPKk21I-Q4
+pB_multi_direct,mB,c12(left)+c18(right),multi_direct,c12 concept+c12_ref2(back) / c18 concept+c18_ref2(back) (image_1-4),night forest camp (as source),kling-video-v3_0_omni,720p,16:9,5,45,AedDNe73w73nPNexSS6fh6gt0GbIRsFfT6PEyBVGQ0OMil864u55kCOcyXeKZd28i4veEn4h
+pB_multi_r2,mB,c12(left)+c18(right),multi,elements 328919778315384 / 328913417664045 (concept cover + ref1-3) - replicate,night forest camp (as source),kling-video-v3_0_omni,720p,16:9,5,45,AR1_02ZdajTEwSd5V2XzCrYpmSEBfdzIRnF6Lg5TjpmQGywMucj_YR6XY4Ehz0axGhz1nPMn
+pB_multi_direct_r2,mB,c12(left)+c18(right),multi_direct,c12 concept+c12_ref2(back) / c18 concept+c18_ref2(back) (image_1-4) - replicate,night forest camp (as source),kling-video-v3_0_omni,720p,16:9,5,45,AZhkElHAJ4SGpHsOv6C5Xy5D7x3EyXIgFMJllpnAffpTbCOHb3cM1gBvLt85Hw-mk-gNQtUy

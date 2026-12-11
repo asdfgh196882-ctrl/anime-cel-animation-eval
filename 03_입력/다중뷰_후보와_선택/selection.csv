@@ -1,0 +1,14 @@
+char,view,idx,detected_view,people,full_body,face_found,own_sim,best_other_sim,accepted,selected,rank
+c12,side,0,back,1,True,False,0.715,0.638,True,False,
+c12,side,1,back,1,True,False,0.666,0.625,True,True,3
+c12,back,1,back,1,True,False,0.71,0.556,True,True,2
+c12,q34,0,back,1,True,False,0.766,0.606,True,True,1
+c12,q34,1,back,1,True,False,0.758,0.589,True,False,
+c18,side,0,back,1,True,False,0.76,0.826,False,False,
+c18,side,1,back,1,True,False,0.794,0.758,True,True,2
+c18,back,0,back,1,True,False,0.678,0.6,True,True,3
+c18,back,1,back,1,True,False,0.505,0.484,True,False,
+c18,q34,0,back,1,True,False,0.801,0.812,False,False,
+c18,q34,1,side,1,True,True,0.668,0.563,True,False,
+c18,front,0,front,1,True,True,0.857,0.815,True,False,
+c18,front,1,front,1,True,True,1.0,0.853,True,True,1
